@@ -21,9 +21,17 @@
     font-size:13px; line-height:1.6; color:#111; background:#fff;
     padding:32px; -webkit-font-smoothing:antialiased; word-break:keep-all;
   }
+  nav { display:flex; gap:16px; margin-bottom:24px; }
+  nav a { color:#111; text-decoration:none; opacity:.4; }
+  nav a:hover, nav a[aria-current="page"] { opacity:1; }
 </style>
 </head>
 <body>
+  <nav>
+    <a href="https://fromnowon.vercel.app">home</a>
+    <a href="/" aria-current="page">uxax</a>
+    <a href="https://fromnowon-motion.vercel.app">motion</a>
+  </nav>
   <p>from now on</p>
   <p>UX/AX Process Archive</p>
   <p>Coming soon</p>
