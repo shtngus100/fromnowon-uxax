@@ -26,7 +26,7 @@
   /* 내비: 홈(fromnowon.vercel.app) 내비와 같은 규칙 */
   @font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
   .site-nav{position:sticky;top:0;z-index:100;background:#fff}
-  .site-nav-in{max-width:1440px;margin:0 auto;display:flex;gap:24px;padding:16px 20px;font:400 13px/1.5 "Inter",-apple-system,sans-serif}
+  .site-nav-in{box-sizing:border-box;max-width:1440px;margin:0 auto;display:flex;gap:24px;padding:16px 20px;font:400 13px/1.5 "Inter",-apple-system,sans-serif}
   .site-nav a{color:#9f9f9f;text-decoration:none;transition:color .15s}
   .site-nav a:hover,.site-nav a[aria-current="page"]{color:#141414}
   @media (min-width:744px){.site-nav-in{padding:20px 40px;font-size:16px}}
